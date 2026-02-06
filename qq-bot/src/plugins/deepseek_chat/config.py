@@ -5,7 +5,7 @@ class Config(BaseModel):
     """DeepSeek聊天插件配置"""
     
     # DeepSeek API Key
-    deepseek_api_key: str = "sk-e52f723cd12a460fb764fb302199bac9"
+    deepseek_api_key: str = ""
     
     # API Base URL
     deepseek_base_url: str = "https://api.deepseek.com"
@@ -58,4 +58,5 @@ AI (小羊)： "非常感谢您的体谅……（轻声笑）。其实，能在�
     
     # 最大回复长度
     deepseek_max_tokens: int = 150
+
 
