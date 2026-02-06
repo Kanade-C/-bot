@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/plugins/deepseek_chat/__init__.py
+src/plugins/deepseek_chat/config.py
+src/qq_deepseek_bot.egg-info/PKG-INFO
+src/qq_deepseek_bot.egg-info/SOURCES.txt
+src/qq_deepseek_bot.egg-info/dependency_links.txt
+src/qq_deepseek_bot.egg-info/requires.txt
+src/qq_deepseek_bot.egg-info/top_level.txt
